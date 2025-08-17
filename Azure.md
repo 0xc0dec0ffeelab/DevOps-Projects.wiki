@@ -2,4 +2,5 @@
 - [Real-Time DevSecOps Pipeline for a DotNet Web App](https://github.com/0xc0dec0ffeelab/DevOps-Projects/tree/master/DevOps-Project-24)
 - [DevSecOps: Deploy Reddit App to Amazon Elastic Kubernetes Service (EKS) using ArgoCD and monitor its performance](https://github.com/0xc0dec0ffeelab/DevOps-Projects/tree/master/DevOps-Project-27)
 - [DevSecOps: OpenAI Chatbot UI Deployment in EKS with Jenkins and Terraform](https://github.com/0xc0dec0ffeelab/DevOps-Projects/tree/master/DevOps-Project-28)
+- [CICD PROJECT: Production Level Blog APP Deployment using EKS, Nexus, SonarQube, Trivy with Monitoring Tools](https://github.com/0xc0dec0ffeelab/DevOps-Projects/tree/master/DevOps-Project-30)
 - [CI/CD Project: Deploy a 3-tier Microservice Voting App using ArgoCD and Azure DevOps Pipeline](https://github.com/0xc0dec0ffeelab/DevOps-Projects/tree/master/DevOps-Project-37)
